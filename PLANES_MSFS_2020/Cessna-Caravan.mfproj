@@ -1,0 +1,5141 @@
+{
+  "Name": "cessna-caravan",
+  "ConfigFiles": [
+    {
+      "Label": "cessna-caravan",
+      "FileName": "D:\\MSFS\\MobiFlightConfigs\\Planes\\MEGA2560-V2.0\\MEGA2560-V2_0-Cessna172.mcc",
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "encoder": {},
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_speed_enc"
+          },
+          "GUID": "9b9175b1-f57c-4cc7-a4f7-264957cdceaa",
+          "Active": false,
+          "Name": "AP - Speed - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_push"
+          },
+          "GUID": "1d91b05b-0568-495a-bc51-48366575ff43",
+          "Active": false,
+          "Name": "AP - Speed - Btn Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_pull"
+          },
+          "GUID": "e0ba2d7e-9a36-4323-98ed-9d22ca4ce761",
+          "Active": false,
+          "Name": "AP - Speed - Btn Pull",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 20",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "1f4dbe8f-c9c8-4240-bb54-00dd221180d2",
+          "Active": false,
+          "Name": "AP - Speed - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "bbb26a5f-319a-49bf-b48a-1f4e0da43e32",
+              "Value": "(A:AIRSPEED INDICATED,Knots)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "3d1f0b85-9d13-45f8-8290-1b28baac0c40",
+          "Active": true,
+          "Name": "AP - Speed - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,0)",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-9999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "a4cddbe7-6ae3-4dde-8868-a872a55864c6",
+          "Active": false,
+          "Name": "AP - Speed - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:AP_ALT_VAR_DEC)",
+              "PresetId": "035b1f1d-1e4e-4809-9713-07fe5ab0581d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)\n(>K:AP_ALT_VAR_DEC)",
+              "PresetId": "035b1f1d-1e4e-4809-9713-07fe5ab0581d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:AP_ALT_VAR_INC)",
+              "PresetId": "6b70bc27-97bf-499e-ba49-3d63984aa593",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)\n(>K:AP_ALT_VAR_INC)",
+              "PresetId": "6b70bc27-97bf-499e-ba49-3d63984aa593",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_alt_enc"
+          },
+          "GUID": "d70fd125-e77c-40f0-9da0-30f1e4aecc0d",
+          "Active": true,
+          "Name": "AP - Alt - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:AP_ALT_HOLD)",
+              "PresetId": "6576fa50-bf22-479a-887d-d30ead2fa137",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_push"
+          },
+          "GUID": "a884f18e-d4b5-4ad9-ab6f-ba510954cb76",
+          "Active": true,
+          "Name": "AP - Alt - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(A:INDICATED ALTITUDE, Feet) (>K:AP_ALT_VAR_SET_ENGLISH)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_pull"
+          },
+          "GUID": "f49fe42c-7160-4a71-b5da-609bf544342d",
+          "Active": true,
+          "Name": "AP - Alt - Pull",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "09df7de7-01e4-43ac-8015-9573385d8acb",
+              "Value": "(A:AUTOPILOT ALTITUDE LOCK,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 22",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "fed26e7a-655c-4c62-a80f-a9096ff8643d",
+          "Active": true,
+          "Name": "AP - Alt - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "3110ef7c-3b03-4d05-99d6-fb582d3ac3f8",
+              "Value": "(A:INDICATED ALTITUDE,Feet)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "b91a3e83-ac62-4cac-ae72-da6feed0a09f",
+          "Active": true,
+          "Name": "AP - Alt - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$/1000",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "7ac4737f-b97d-4bbb-af35-7067a5f1c1aa",
+              "Value": "(A:AUTOPILOT ALTITUDE LOCK VAR:1,Feet)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "919b1076-ad31-4fd1-9709-7646d27cf4e6",
+          "Active": true,
+          "Name": "AP - Alt - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$/1000",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:HEADING_BUG_DEC)",
+              "PresetId": "26e6436d-3eb5-4025-b8ad-57bcc1c55035",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)\n(>K:HEADING_BUG_DEC)",
+              "PresetId": "26e6436d-3eb5-4025-b8ad-57bcc1c55035",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:HEADING_BUG_INC)",
+              "PresetId": "a5629735-057a-4442-86f3-27c11e9dfcc8",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)\n(>K:HEADING_BUG_INC)",
+              "PresetId": "a5629735-057a-4442-86f3-27c11e9dfcc8",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_heading_enc"
+          },
+          "GUID": "a824d50e-54e9-4877-82a8-16f5b961c32f",
+          "Active": true,
+          "Name": "AP - Heading - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:AP_PANEL_HEADING_HOLD)",
+              "PresetId": "3f56b530-ef2e-4430-8811-ad9b135309f4",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_push"
+          },
+          "GUID": "cf71ef21-28ee-40bf-b945-a77d8b1e859a",
+          "Active": true,
+          "Name": "AP - Heading - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(A:HEADING INDICATOR, degrees) (>K:HEADING_BUG_SET)",
+              "PresetId": "67c38b01-e4cd-448c-a572-cba1b6d250f5",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_pull"
+          },
+          "GUID": "8464c1a4-c7a8-4049-bfff-1951d074d174",
+          "Active": true,
+          "Name": "AP - Heading - Pull",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "15fbb8c9-f68b-4745-9cb5-47a93f98da28",
+              "Value": "(A:AUTOPILOT HEADING LOCK, Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 23",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "0ca68b5b-89ff-4947-a39e-5019818f3178",
+          "Active": true,
+          "Name": "AP - Heading - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "432ee95b-4bff-42b6-9ce2-58ce4e6a6344",
+              "Value": "(A:HEADING INDICATOR,Degrees)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 2,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "eaba026e-89dd-4c4b-874c-d290402f2587",
+          "Active": true,
+          "Name": "AP - Heading - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,0)",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "e47210e8-7db4-4980-9f57-b3682fb3742d",
+              "Value": "(A:AUTOPILOT HEADING SLOT INDEX, number) 1 == if{ (A:AUTOPILOT HEADING LOCK DIR,Degrees) } els{ (0) }\n",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 2,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "4d24154e-e9cd-4573-b852-aa96295c79d7",
+          "Active": true,
+          "Name": "AP - Heading - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:AP_VS_VAR_DEC)",
+              "PresetId": "2fdf3342-238b-4055-9fd9-97aaa666e278",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)\n(>K:AP_VS_VAR_DEC)",
+              "PresetId": "2fdf3342-238b-4055-9fd9-97aaa666e278",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:AP_VS_VAR_INC)",
+              "PresetId": "49533c9c-bcb5-42f6-9c23-353a4a89e53b",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)\n(>K:AP_VS_VAR_INC)",
+              "PresetId": "49533c9c-bcb5-42f6-9c23-353a4a89e53b",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_vs_enc"
+          },
+          "GUID": "e19c278f-4ab0-40f7-8d47-f47adb830306",
+          "Active": true,
+          "Name": "AP - Vs - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:AP_PANEL_VS_HOLD)",
+              "PresetId": "6a81e461-5a7b-4dbf-b0b2-7cacc179df42",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_vs_push"
+          },
+          "GUID": "510a5a82-b511-4b76-8657-ff8f53a01b8b",
+          "Active": true,
+          "Name": "AP - Vs - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:AP_VS_VAR_SET_ENGLISH)",
+              "PresetId": "b346d978-ef66-426d-ac74-a89148c4c0bf",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_vs_pull"
+          },
+          "GUID": "ec336341-92bc-4369-8a44-c0e8583b3b56",
+          "Active": true,
+          "Name": "AP - Vs - Pull",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "d67d3855-0211-4ef6-acdf-c155d4fec9ca",
+              "Value": "(A:AUTOPILOT VERTICAL HOLD, Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 21",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "f10e9aac-44d9-4946-ad8b-a5525f49aced",
+          "Active": true,
+          "Name": "AP - Vs - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "d9f02170-cc32-474c-b680-8fa1d8891677",
+              "Value": "(A:VERTICAL SPEED,Feet per minute)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 4,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "3a7d6472-bf1e-4903-90a6-410326f1dfd5",
+          "Active": true,
+          "Name": "AP - Vs - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,1)",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "bc545a04-646d-41ce-a510-2c798f7dfe1d",
+              "Value": "(A:AUTOPILOT VERTICAL HOLD VAR,Feet/minute)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 4,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "bbd67055-c2c2-4892-aac0-a17c01906403",
+          "Active": true,
+          "Name": "AP - Vs - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_PFD_CRS_DEC)",
+              "PresetId": "5e79e34d-0346-447a-9f07-ce69d65d9a36",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n(>H:AS1000_PFD_CRS_DEC)\n",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_PFD_CRS_INC)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n(>H:AS1000_PFD_CRS_INC)\n",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_nav_enc"
+          },
+          "GUID": "27787983-dad0-4db9-aa42-36a52c39d8d5",
+          "Active": true,
+          "Name": "AP - Nav - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>B:AS1000_AUTOPILOT_NAVIGATION_PFD_TOGGLE)",
+              "PresetId": "0ada5fc2-0e01-48ca-ab2b-388f5348822c",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_nav_push"
+          },
+          "GUID": "5e51c58e-6f3a-49ed-85f8-94509623a6b9",
+          "Active": true,
+          "Name": "AP - Nav - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "4224fc05-b6e9-44d4-9468-c546a05a99c4",
+              "Value": "(A:AUTOPILOT NAV1 LOCK,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 19",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "0c57dcf1-80b4-4f78-9c09-f89040c19dd0",
+          "Active": true,
+          "Name": "AP - Nav - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "29a5199a-298d-45d9-bd7f-bc64c4603443",
+              "Value": "(A:NAV DME:1,Nautical miles)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 5,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "6775fef4-9829-4626-b394-6fa65c041c73",
+          "Active": true,
+          "Name": "AP - Nav - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "6bbf319a-5031-477e-ba46-8a24936f7d25",
+              "Value": "(A:NAV OBS:1,Degrees)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 5,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "b632e148-face-41ad-8820-6bce1659d4e8",
+          "Active": true,
+          "Name": "AP - Nav - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "0 (>K:KOHLSMAN_DEC)",
+              "PresetId": "dabf5ca3-ee32-4e29-a24e-51d475536e6d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)\n0 (>K:KOHLSMAN_DEC)",
+              "PresetId": "dabf5ca3-ee32-4e29-a24e-51d475536e6d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "0 (>K:KOHLSMAN_INC)",
+              "PresetId": "d172f0f9-5d2f-4e1e-b0f2-34208279c121",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)\n0 (>K:KOHLSMAN_INC)",
+              "PresetId": "d172f0f9-5d2f-4e1e-b0f2-34208279c121",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-baro_enc"
+          },
+          "GUID": "3eb0af50-07d8-4b85-94ec-403c6d6f3aeb",
+          "Active": true,
+          "Name": "AP - Baro - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(L:MiBaroToggle, Bool) ! (>L:MiBaroToggle, Bool) (L:MiBaroToggle, Bool) if{ (>K:BAROMETRIC_STD_PRESSURE) } els{ 0 (>K:BAROMETRIC) }",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-baro_push"
+          },
+          "GUID": "5e61b4dc-ffc2-4a41-aed1-c436c33aa1e1",
+          "Active": true,
+          "Name": "AP - Baro - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "6a967ca0-889a-4841-8244-7aae9c214407",
+              "Value": "(A:KOHLSMAN SETTING HG, Number) 33.866 / near",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 6,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "8bb07a4d-f57d-4bb9-bb35-3f1b0f8544d9",
+          "Active": true,
+          "Name": "AP - Baro - Pantalla 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$/100",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "ca26c5cf-f9a9-46cd-9e47-1d50f9c03fe8",
+              "Value": "(A:KOHLSMAN SETTING HG, Number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8888"
+          },
+          "Device": {
+            "Name": "a-max_7219",
+            "DisplayLedAddress": "a-max_7219",
+            "DisplayLedConnector": 6,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "a-max_7219",
+          "GUID": "c373c8a1-7a25-4df6-afac-032efde20b1f",
+          "Active": true,
+          "Name": "AP - Baro - Pantalla 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$/100",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "9999",
+                "IfValue": "HHHH",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "<=",
+                "Value": "-999",
+                "IfValue": "LLLL",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>B:AS1000_AUTOPILOT_AP_PFD_TOGGLE)",
+              "PresetId": "136436bd-5e9e-472e-a188-03f28818c158",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_ap_push"
+          },
+          "GUID": "8d302a10-f353-4d81-b4f4-7e396a7ba511",
+          "Active": true,
+          "Name": "AP - AutoPilot - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "59411677-275b-4f69-82d2-eb93c20db76c",
+              "Value": "(A:AUTOPILOT MASTER,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 7",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "f3a48484-5241-4c02-994b-d09da6cb9203",
+          "Active": true,
+          "Name": "AP - AutoPilot - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-auto_thrt_push"
+          },
+          "GUID": "c51b12a6-ed6a-45d8-b8ad-91ac6e36b0e7",
+          "Active": false,
+          "Name": "AP - AutoThrottle  - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 1",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "30c294b1-b3f4-445d-b01d-a393791f3306",
+          "Active": false,
+          "Name": "AP - AutoThrottle - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:PARKING_BRAKES)",
+              "PresetId": "c1cb32b4-fd35-41ab-8ff7-c407bd407998",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-brake_push"
+          },
+          "GUID": "379676f3-2669-419f-82b7-3e512aa0265c",
+          "Active": true,
+          "Name": "AP - Parking Brake - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "2e43970d-9f51-4c6e-91cb-c85a9341c566",
+              "Value": "(A:BRAKE PARKING POSITION,Position)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 6",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "aca2acc5-9866-469f-b3f8-c46d6426a369",
+          "Active": true,
+          "Name": "AP - Parking Brake - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-reverse_push"
+          },
+          "GUID": "a5b03160-d1c1-4142-8181-5b80a850415c",
+          "Active": false,
+          "Name": "AP - Reverse - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 2",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "fae7854f-c977-431f-ac84-52744a49e2ae",
+          "Active": false,
+          "Name": "AP - Reverse - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_up_push"
+          },
+          "GUID": "cf93fd1f-55a4-4ab8-b24b-b39cd328c26e",
+          "Active": false,
+          "Name": "AP - Gears - Push Up",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_dow_push"
+          },
+          "GUID": "c7e52b75-bd86-437a-94fb-7865b05ba57c",
+          "Active": false,
+          "Name": "AP - Gears - Push Down",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 3",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "efbdfec3-fbed-47f7-96e8-22c74d940b1a",
+          "Active": false,
+          "Name": "AP - Gears - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:FLAPS_DECR)",
+              "PresetId": "9415a1f7-8a3c-40d2-8f05-6c49a24f57bd",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-flaps_up_push"
+          },
+          "GUID": "5b400ce3-2f5e-43c7-ac77-d3cdc2e89da9",
+          "Active": true,
+          "Name": "AP - Flaps - Push Up",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:FLAPS_INCR)",
+              "PresetId": "e624c562-179c-4b0e-87f4-08ff26066251",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-flaps_dow_push"
+          },
+          "GUID": "d83719af-dc94-46ac-b44b-678e97e9a420",
+          "Active": true,
+          "Name": "AP - Flaps - Push Down",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "46bc1d50-ec0e-4337-9648-4a617d690728",
+              "Value": "(A:FLAPS HANDLE PERCENT,Percent Over 100)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 4",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "529f75a7-5b7d-4da2-8f2d-dc31f25a04e0",
+          "Active": true,
+          "Name": "AP - Flaps - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-spoiler_u_push"
+          },
+          "GUID": "eb664e59-bac2-467f-b6e7-ddc40f97e4eb",
+          "Active": false,
+          "Name": "AP - Spoilers - Push Up",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-spoil_dw_push"
+          },
+          "GUID": "300d674a-371e-475b-8a79-8ea7a4d917eb",
+          "Active": false,
+          "Name": "AP - Spoilers - Push Down",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "-",
+              "Value": "",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 5",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "ee48667f-0d7d-4366-a438-3a95c0b21c33",
+          "Active": false,
+          "Name": "AP - Spoilers - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:RUDDER_TRIM_LEFT)",
+              "PresetId": "4649ae1d-ba6a-4de8-88a1-ae28fb9894e9",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:RUDDER_TRIM_LEFT)\n(>K:RUDDER_TRIM_LEFT)\n(>K:RUDDER_TRIM_LEFT)\n(>K:RUDDER_TRIM_LEFT)",
+              "PresetId": "4649ae1d-ba6a-4de8-88a1-ae28fb9894e9",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:RUDDER_TRIM_RIGHT)",
+              "PresetId": "28585ee0-ea69-42ee-9b19-bb99c39f6561",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:RUDDER_TRIM_RIGHT)\n(>K:RUDDER_TRIM_RIGHT)\n(>K:RUDDER_TRIM_RIGHT)\n(>K:RUDDER_TRIM_RIGHT)",
+              "PresetId": "28585ee0-ea69-42ee-9b19-bb99c39f6561",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_rudder_enc"
+          },
+          "GUID": "bce1f761-f707-4d15-ac66-57acd08634c7",
+          "Active": true,
+          "Name": "AP - Trim Rudder - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "0 (>A:RUDDER TRIM PCT, Percent)\n",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-trim_rudde_push"
+          },
+          "GUID": "34f3665e-042b-48b5-8d33-c1023e710191",
+          "Active": true,
+          "Name": "AP - Trim Rudder - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:ELEV_TRIM_DN)",
+              "PresetId": "44cf55ab-06f6-4e7d-83e6-6144f713da5c",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:ELEV_TRIM_DN)\n(>K:ELEV_TRIM_DN)\n(>K:ELEV_TRIM_DN)\n(>K:ELEV_TRIM_DN)\n(>K:ELEV_TRIM_DN)",
+              "PresetId": "b96b3bcf-a794-4eb5-a3f8-bc54649c6748",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:ELEV_TRIM_UP)",
+              "PresetId": "adc21a38-0671-481d-aa80-233c7ca33823",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:ELEV_TRIM_UP)\n(>K:ELEV_TRIM_UP)\n(>K:ELEV_TRIM_UP)\n(>K:ELEV_TRIM_UP)\n(>K:ELEV_TRIM_UP)",
+              "PresetId": "7d01be5a-5843-4ec6-a642-b7fc6d3a2678",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_elev_enc"
+          },
+          "GUID": "3b207881-7e59-46ea-ab4a-b21c34baeedd",
+          "Active": true,
+          "Name": "AP - Trim Elevator - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "0 (>A:ELEVATOR TRIM POSITION, Number)\n",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-trim_elev_push"
+          },
+          "GUID": "40383833-439f-44fe-b28b-af83188352fd",
+          "Active": true,
+          "Name": "AP - Trim Elevator - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:AILERON_TRIM_LEFT)",
+              "PresetId": "0b182050-3599-4f99-abb5-88857c5fef1d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(>K:AILERON_TRIM_LEFT)\n(>K:AILERON_TRIM_LEFT)\n(>K:AILERON_TRIM_LEFT)\n(>K:AILERON_TRIM_LEFT)",
+              "PresetId": "0b182050-3599-4f99-abb5-88857c5fef1d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:AILERON_TRIM_RIGHT)",
+              "PresetId": "ab0e0748-eeea-4f92-95d4-0421f82ef1f4",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:AILERON_TRIM_RIGHT)\n(>K:AILERON_TRIM_RIGHT)\n(>K:AILERON_TRIM_RIGHT)\n(>K:AILERON_TRIM_RIGHT)",
+              "PresetId": "ab0e0748-eeea-4f92-95d4-0421f82ef1f4",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_aile_enc"
+          },
+          "GUID": "b74290c5-a435-43ed-9c1f-c898c23baf64",
+          "Active": true,
+          "Name": "AP - Trim Aileron - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "0 (>A:AILERON TRIM PCT, Percent)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-trim_aile_push"
+          },
+          "GUID": "d667db26-d9a8-4e48-8277-32be90e2505d",
+          "Active": true,
+          "Name": "AP - Trim Aileron - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "4118a0b1-13a4-44e1-b68b-7c74f37f3045",
+              "Value": "(A:MASTER CAUTION ACTIVE,bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 9",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "3449c389-30f0-49b3-9991-d72a782b1e3b",
+          "Active": true,
+          "Name": "AP - Caution Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              },
+              {
+                "Type": "Blink",
+                "BlinkValue": "0",
+                "OnOffSequence": [
+                  500,
+                  500
+                ],
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "67e39432-1e1d-4d4d-bcb6-b75b0458338c",
+              "Value": "(A:MASTER WARNING ACTIVE,bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 15",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "b2a33f38-d0f9-413b-a397-e4d9339f228c",
+          "Active": true,
+          "Name": "AP - Warning Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              },
+              {
+                "Type": "Blink",
+                "BlinkValue": "0",
+                "OnOffSequence": [
+                  500,
+                  500
+                ],
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:TOGGLE_NAV_LIGHTS)",
+              "PresetId": "6f547df5-e012-4fff-bb18-7a9ea508573e",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_nav_push"
+          },
+          "GUID": "f12f2e4f-944a-4b49-a321-2e90240a94fa",
+          "Active": true,
+          "Name": "AP - Lights Nav - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b21526b3-cfd0-410e-8b35-55d217f45a57",
+              "Value": "(A:LIGHT NAV,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 14",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "7752913e-e1d3-40bb-bfb4-c697bee73d3d",
+          "Active": true,
+          "Name": "AP - Lights Nav - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:TOGGLE_BEACON_LIGHTS)",
+              "PresetId": "3c21e5d3-2f0a-4028-8043-389d5ca93aa1",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_beac_push"
+          },
+          "GUID": "c715c846-ecb4-480d-b211-e5836ca71e6e",
+          "Active": true,
+          "Name": "AP - Lights Beacon - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "23b8186d-5e2e-4cf8-a9f3-c1221eea3373",
+              "Value": "(A:LIGHT BEACON ON,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 13",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "7330060a-da41-47e8-88bc-bcc4e54f776d",
+          "Active": true,
+          "Name": "AP - Lights Beacon - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>B:LIGHTING_TAXI_1_TOGGLE)",
+              "PresetId": "e3d1c61c-3d04-4b9f-9929-4cd1979e4168",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_taxi_push"
+          },
+          "GUID": "024f2437-ae79-4fe2-b3af-4f57078eb504",
+          "Active": true,
+          "Name": "AP - Lights Taxi - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "4e76f093-b302-432e-b1ac-c1f3885c5684",
+              "Value": "(A:LIGHT TAXI,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 12",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "f82de816-2fe4-4b2d-a591-1d3425107ef7",
+          "Active": true,
+          "Name": "AP - Lights Taxi - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:STROBES_TOGGLE)",
+              "PresetId": "1a7c2e25-2eaa-4b87-a6e6-8bcc460470ed",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_strb_push"
+          },
+          "GUID": "15877cac-706d-4000-8c65-0fe378a86439",
+          "Active": true,
+          "Name": "AP - Lights Strobe - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "140d5c90-6bc4-4201-941d-01b4752e24a0",
+              "Value": "(A:LIGHT STROBE ON,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 11",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "897c464a-9231-436d-bdcb-b8161ad79fd6",
+          "Active": true,
+          "Name": "AP - Lights Strobe - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:LANDING_LIGHTS_TOGGLE)",
+              "PresetId": "63d5669c-e2a2-4723-b306-79db3c47570b",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_land_push"
+          },
+          "GUID": "eca2121b-fa7c-4f5a-8d97-e2de58255bd1",
+          "Active": true,
+          "Name": "AP - Lights Land - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b0abd7a4-65cb-4109-b85b-6df6431ebcd6",
+              "Value": "(A:LIGHT LANDING,Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 10",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "4bcf9b0f-3662-4b31-95b0-aa8962adbabf",
+          "Active": true,
+          "Name": "AP - Lights Land - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "!=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "a_var_bright_displays",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 5.0
+          },
+          "DeviceType": "-",
+          "GUID": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
+          "Active": true,
+          "Name": "AP - VARS  - a_var_bright_displays",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "15",
+                "IfValue": "15",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "2",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "a_var_bright_displays",
+                "Expression": "Max($-1,1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "onRight": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "a_var_bright_displays",
+                "Expression": "Min($+1,15)"
+              },
+              "Type": "VariableInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-bright_max7219"
+          },
+          "GUID": "1433a0ff-811a-4bf0-9bcb-5046f0914ff9",
+          "Active": true,
+          "Name": "AP - Bright Displays - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "a_var_bright_leds",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-pin_pwm",
+            "Pin": "a-pin_pwm",
+            "Brightness": 255,
+            "PwmMode": true,
+            "Type": "Output"
+          },
+          "DeviceType": "Output",
+          "DeviceName": "a-pin_pwm",
+          "GUID": "d1402c91-254c-4bd7-92cc-36c55a09a186",
+          "Active": true,
+          "Name": "AP - Bright Leds - Pwm",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "220",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "a_var_bright_leds",
+                "Expression": "Min($+25,254)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "onRight": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "a_var_bright_leds",
+                "Expression": "Max($-25,1)"
+              },
+              "Type": "VariableInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-bright_leds"
+          },
+          "GUID": "8b29bd9c-5bb4-4f8a-9f76-9cb132f0a062",
+          "Active": true,
+          "Name": "AP - Bright Leds - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n} els{\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n}\n\n",
+              "PresetId": "9e748e8d-2ee3-47fc-9253-dac2452f8cbe",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n    (>K:COM_RADIO_WHOLE_DEC)     ; COM1\n} els{\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n    (>K:COM2_RADIO_WHOLE_DEC)    ; COM2\n}\n",
+              "PresetId": "ec154767-41ce-4a2f-865b-3e6fe7c90c89",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_WHOLE_INC)\n} els{\n    (>K:COM2_RADIO_WHOLE_INC)\n}\n",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n    (>K:COM_RADIO_WHOLE_INC)\n} els{\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n    (>K:COM2_RADIO_WHOLE_INC)\n}",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-com_enc1"
+          },
+          "GUID": "c4318634-6176-44c4-8871-20714dffa907",
+          "Active": true,
+          "Name": "RADIO - COM - Encoder Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n} els{\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n}\n",
+              "PresetId": "04725cc3-7346-4f5d-ad89-c1ffaaa6e978",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n    (>K:COM_RADIO_FRACT_DEC)     ; COM1\n} els{\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n    (>K:COM2_RADIO_FRACT_DEC)    ; COM2\n}\n",
+              "PresetId": "04725cc3-7346-4f5d-ad89-c1ffaaa6e978",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n} els{\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n}\n",
+              "PresetId": "04725cc3-7346-4f5d-ad89-c1ffaaa6e978",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex) 1 == if{\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n    (>K:COM_RADIO_FRACT_INC)     ; COM1\n} els{\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n    (>K:COM2_RADIO_FRACT_INC)    ; COM2\n}\n",
+              "PresetId": "04725cc3-7346-4f5d-ad89-c1ffaaa6e978",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-com_enc2"
+          },
+          "GUID": "d2776f79-1360-4662-bad7-89972818fa3f",
+          "Active": true,
+          "Name": "RADIO - COM - Encoder Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(L:AS1000_PFD_SelectedComIndex, Number) 1 == if{\n    (>K:COM_STBY_RADIO_SWAP)\n} els{\n    (>K:COM2_RADIO_SWAP)\n}",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-com_push1"
+          },
+          "GUID": "99dd545d-c115-48e4-8f10-b64e63602f2f",
+          "Active": true,
+          "Name": "RADIO - COM - Push 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_COM_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-com_push2"
+          },
+          "GUID": "4f9bb5de-2af6-4d3f-b984-4b67f42af65b",
+          "Active": true,
+          "Name": "RADIO - COM - Push 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "8254650f-71e2-47f3-9ae0-336382dac4fa",
+              "Value": "(L:AS1000_PFD_SelectedComIndex, Number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 1",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": true,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "302fa54e-558e-4774-a99e-6ddd152d61d1",
+          "Active": true,
+          "Name": "RADIO - COM1 active - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "8254650f-71e2-47f3-9ae0-336382dac4fa",
+              "Value": "(L:AS1000_PFD_SelectedComIndex, Number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 2",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "cd9346fd-ffbf-44c4-b76b-416483c4b547",
+          "Active": true,
+          "Name": "RADIO - COM2 active - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "2",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b5a95362-411e-422d-9e6e-598b8b0bdcdf",
+              "Value": "(A:COM ACTIVE FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "f3850ac5-7be3-4cd1-badc-7e91b67cd4d7",
+          "Active": true,
+          "Name": "RADIO - COM1 active - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "Value": "(A:COM STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 2,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "e437e091-fb46-45e3-a67f-e74a7d12993d",
+          "Active": true,
+          "Name": "RADIO - COM1 pasive - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "b5a95362-411e-422d-9e6e-598b8b0bdcdf",
+              "Value": "(A:COM ACTIVE FREQUENCY:2,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "51eb5b27-b68c-4546-9750-6fb390c69ade",
+          "Active": true,
+          "Name": "RADIO - COM2 active - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "Value": "(A:COM STANDBY FREQUENCY:2,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "8.8.8.8.8.8.8.8.8"
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 4,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "b5072ae1-4c5b-4e7b-b781-097d0d5a7233",
+          "Active": true,
+          "Name": "RADIO - COM2 pasive - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_WHOLE_DEC)\n} els{\n    (>K:NAV2_RADIO_WHOLE_DEC)\n}\n",
+              "PresetId": "9e748e8d-2ee3-47fc-9253-dac2452f8cbe",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n    (>K:NAV1_RADIO_WHOLE_DEC)\n} els{\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n    (>K:NAV2_RADIO_WHOLE_DEC)\n}\n",
+              "PresetId": "9e748e8d-2ee3-47fc-9253-dac2452f8cbe",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_WHOLE_INC)\n} els{\n    (>K:NAV2_RADIO_WHOLE_INC)\n}\n",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n    (>K:NAV1_RADIO_WHOLE_INC)\n} els{\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n    (>K:NAV2_RADIO_WHOLE_INC)\n}\n",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-nav_enc1"
+          },
+          "GUID": "9ac82237-0eea-46db-9878-01f4b6706df2",
+          "Active": true,
+          "Name": "RADIO - NAV - Encoder Mhz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_FRACT_DEC)\n} els{\n    (>K:NAV2_RADIO_FRACT_DEC)\n}\n",
+              "PresetId": "9e748e8d-2ee3-47fc-9253-dac2452f8cbe",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onLeftFast": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n    (>K:NAV1_RADIO_FRACT_DEC)\n} els{\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n    (>K:NAV2_RADIO_FRACT_DEC)\n}\n",
+              "PresetId": "9e748e8d-2ee3-47fc-9253-dac2452f8cbe",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_FRACT_INC)\n} els{\n    (>K:NAV2_RADIO_FRACT_INC)\n}\n",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(L:AS1000_PFD_SelectedNavIndex) 1 == if{\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n    (>K:NAV1_RADIO_FRACT_INC)\n} els{\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n    (>K:NAV2_RADIO_FRACT_INC)\n}\n",
+              "PresetId": "e1a79c8b-2e4a-49b2-9284-d1cf0adc5707",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-nav_enc2"
+          },
+          "GUID": "094084d5-b8b2-4328-a4a4-23877488c7c0",
+          "Active": true,
+          "Name": "RADIO - NAV - Encoder Khz",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_NAV_Switch)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-nav_push1"
+          },
+          "GUID": "2cdede2c-3674-49ea-b424-80b27e3dbc58",
+          "Active": true,
+          "Name": "RADIO - NAV - Push 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_NAV_Push)",
+              "PresetId": "f0fb9102-a592-4ce8-b810-41a9fbdc7419",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-nav_push2"
+          },
+          "GUID": "4fb4011b-d4c2-4e44-a39f-5c3435d4b231",
+          "Active": true,
+          "Name": "RADIO - NAV - Push 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "61ef2615-5d3c-46f1-8045-1b6dec6f92cc",
+              "Value": "(L:AS1000_PFD_SelectedNavIndex, Number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 3",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "b399b3ce-c8f9-4405-bf78-0d9451ec6a27",
+          "Active": true,
+          "Name": "RADIO - NAV1 active - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "61ef2615-5d3c-46f1-8045-1b6dec6f92cc",
+              "Value": "(L:AS1000_PFD_SelectedNavIndex, Number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 4",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "7d1f6015-e3fd-4081-aa0a-a9fd41503dad",
+          "Active": true,
+          "Name": "RADIO - NAV2 active - Led",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "2",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "37a19dbf-bfc5-4193-ac3e-591772069e42",
+              "Value": "(A:NAV ACTIVE FREQUENCY:1,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 5,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "47b538da-3b8b-4dc3-93e4-adee8e7818e8",
+          "Active": true,
+          "Name": "RADIO - NAV1 active - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "Value": "(A:NAV STANDBY FREQUENCY:1,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 2,
+            "Float64": 0.0,
+            "String": "88.888"
+          },
+          "Device": {
+            "Name": "r-max_7219_1",
+            "DisplayLedAddress": "r-max_7219_1",
+            "DisplayLedConnector": 6,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_1",
+          "GUID": "18d91a8a-37d7-445a-98ab-a920afe746b5",
+          "Active": true,
+          "Name": "RADIO - NAV1 pasive - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "37a19dbf-bfc5-4193-ac3e-591772069e42",
+              "Value": "(A:NAV ACTIVE FREQUENCY:2,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "e52070c2-a056-4b6f-b917-7e12f572df2d",
+          "Active": true,
+          "Name": "RADIO - NAV2 active - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "Value": "(A:NAV STANDBY FREQUENCY:2,MHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 88.888
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 2,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "82893200-7f11-44d5-9e72-c722c124a5d9",
+          "Active": true,
+          "Name": "RADIO - NAV2 pasive - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "Round($,2)",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:ADF_1000_DEC)\n",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:ADF_1000_INC)\n",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-adf_enc"
+          },
+          "GUID": "f8ff72a4-2721-4678-a80e-9e666d8896d4",
+          "Active": true,
+          "Name": "RADIO - ADF - Encoder - digit 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:ADF_100_DEC)\n",
+              "PresetId": "823422fb-6b3a-4b07-a115-82135ad542d6",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:ADF_100_INC)\n",
+              "PresetId": "427ce722-902a-4264-b25c-2b96621281cb",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-adf_enc"
+          },
+          "GUID": "765d1fdb-0e5d-42c9-aae1-ca3ef6483001",
+          "Active": true,
+          "Name": "RADIO - ADF - Encoder - digit 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:ADF_10_DEC)\n",
+              "PresetId": "0e4cf0c2-4d10-4f03-83b6-139870954f43",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:ADF_10_INC)\n",
+              "PresetId": "427ce722-902a-4264-b25c-2b96621281cb",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-adf_enc"
+          },
+          "GUID": "ddac639a-1e6c-4dd8-824d-97ab709776e1",
+          "Active": true,
+          "Name": "RADIO - ADF - Encoder - digit 3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "4",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:ADF_1_DEC)\n",
+              "PresetId": "66b19233-6b58-4c08-9b35-c62f45e9c4b7",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:ADF_1_INC)\n",
+              "PresetId": "427ce722-902a-4264-b25c-2b96621281cb",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-adf_enc"
+          },
+          "GUID": "1da9083f-ad77-45d8-8404-69b8a9310d01",
+          "Active": true,
+          "Name": "RADIO - ADF - Encoder - digit 4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "5",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_caret_pos_adf",
+                "Expression": "if($=5, 1, $ + 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-adf_push1"
+          },
+          "GUID": "ad56dc08-c600-4e3a-bf90-e3157619a7f3",
+          "Active": true,
+          "Name": "RADIO - ADF - Push 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:ADF1_RADIO_SWAP)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-adf_push2"
+          },
+          "GUID": "085cd65b-4559-452b-8019-4d547de9f245",
+          "Active": true,
+          "Name": "RADIO - ADF - Push 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "2e699250-5034-4b3b-9f4d-a24c6a441ba2",
+              "Value": "(A:ADF ACTIVE FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "74af6f2c-eaae-4acd-9c1a-d71c4793e405",
+          "Active": true,
+          "Name": "RADIO - ADF active - Display",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "1734cf8b-af1b-4f74-94e8-f18513c7dd88",
+              "Value": "(A:ADF STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "526f4f37-c61e-4a6f-83de-6c3816194141",
+          "Active": true,
+          "Name": "RADIO - ADF pasive - Display - full",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "1734cf8b-af1b-4f74-94e8-f18513c7dd88",
+              "Value": "(A:ADF STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "c28de243-9e81-40e6-a812-7bb4becbe9d8",
+          "Active": true,
+          "Name": "RADIO - ADF pasive - Display - digit 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "1734cf8b-af1b-4f74-94e8-f18513c7dd88",
+              "Value": "(A:ADF STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "2"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "a185adc7-8b4d-40b6-96f1-958c06c74fb0",
+          "Active": true,
+          "Name": "RADIO - ADF pasive - Display - digit 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "1734cf8b-af1b-4f74-94e8-f18513c7dd88",
+              "Value": "(A:ADF STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "1"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "41621918-33f4-460c-b958-d22e9c9fe883",
+          "Active": true,
+          "Name": "RADIO - ADF pasive - Display - digit 3",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "4",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "1734cf8b-af1b-4f74-94e8-f18513c7dd88",
+              "Value": "(A:ADF STANDBY FREQUENCY:1,KHz)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-max_7219_2",
+            "DisplayLedAddress": "r-max_7219_2",
+            "DisplayLedConnector": 3,
+            "DisplayLedModuleSize": 8,
+            "DisplayLedPadding": true,
+            "DisplayLedPaddingChar": " ",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "0"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-max_7219_2",
+          "GUID": "13de7e67-4754-44f5-96c7-7cb7f8d4f0aa",
+          "Active": true,
+          "Name": "RADIO - ADF pasive - Display - digit 4",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_adf",
+              "Operand": "=",
+              "Value": "5",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:XPNDR_1000_DEC)",
+              "PresetId": "-",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:XPNDR_1000_INC)",
+              "PresetId": "-",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-sqwak_enc"
+          },
+          "GUID": "2d374be9-e208-4bb3-9243-8fd6739b74b9",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Encoder - digit 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:XPNDR_100_DEC)",
+              "PresetId": "03d314e6-bc23-4a44-b2d5-6ac922f3f6c1",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:XPNDR_100_INC)",
+              "PresetId": "be08f72f-7e9f-4d8e-bfd9-19cd926596c1",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-sqwak_enc"
+          },
+          "GUID": "b03e5387-0a55-4932-89d2-9e843fc0e5e1",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Encoder - digit 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:XPNDR_10_DEC)",
+              "PresetId": "4bd8d51a-8bce-43e0-8de3-8510ef4af071",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:XPNDR_10_INC)",
+              "PresetId": "7fece887-9baa-4c89-b29a-2e8f9b14684d",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRightFast": {
+              "Command": "(>K:XPNDR_1_INC)\n(>K:XPNDR_1_INC)\n(>K:XPNDR_1_INC)\n(>K:XPNDR_1_INC)\n(>K:XPNDR_1_INC)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-sqwak_enc"
+          },
+          "GUID": "9017829d-11de-4ef8-80b1-60307a072423",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Encoder - digit 3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "4",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>K:XPNDR_1_DEC)",
+              "PresetId": "03d314e6-bc23-4a44-b2d5-6ac922f3f6c1",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>K:XPNDR_1_INC)",
+              "PresetId": "be08f72f-7e9f-4d8e-bfd9-19cd926596c1",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-sqwak_enc"
+          },
+          "GUID": "3c885df6-fabb-499c-868d-67b88cb44b37",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Encoder - digit 4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "5",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_caret_pos_sqwak",
+                "Expression": "if($=5, 1, $ + 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push1"
+          },
+          "GUID": "84d6c855-0d3c-4b71-a49f-4ebed7a38dd3",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_transponder_mode",
+                "Expression": "if($<3, $+1, 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push2"
+          },
+          "GUID": "70938000-618c-4de0-affc-a35cdbdfff64",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>K:XPNDR_IDENT_ON)",
+              "PresetId": "-",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push3"
+          },
+          "GUID": "e4be0728-4b88-4d1a-8bb6-15feea0a4af4",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "3 (>A:TRANSPONDER STATE:1, Enum)",
+              "PresetId": "6bb83f0e-6466-4cc1-9f3d-26c205a340a5",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push2"
+          },
+          "GUID": "74df96db-7f61-4ade-b054-6e4a5b7af5be",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push Mode StdBy",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "config",
+              "Ref": "c28eaf2d-d653-4d53-bba3-2a912654f03f",
+              "Operand": ">",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "4 (>A:TRANSPONDER STATE:1, Enum)",
+              "PresetId": "8ada3445-57ec-452a-83e4-d8735b324e98",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push2"
+          },
+          "GUID": "4e948816-f576-4c40-9fe3-d78fa7c9ceef",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push Mode On",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "config",
+              "Ref": "de5bb556-1a0e-4a15-a30b-ac388f8b8fb9",
+              "Operand": ">",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "1 (>A:TRANSPONDER STATE:1, Enum)",
+              "PresetId": "0",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "r-sqwak_push2"
+          },
+          "GUID": "ef2bb7c1-303e-4191-b64a-41602e4f191c",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Push Mode Alt",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "config",
+              "Ref": "2c2bf86f-2a2b-42f8-b88c-95f1c6f4f72a",
+              "Operand": ">",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "7d54c6ef-2128-4df8-acf6-a5303fe54a8e",
+              "Value": "(A:TRANSPONDER STATE:1,Enum)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 0",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "c28eaf2d-d653-4d53-bba3-2a912654f03f",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Led stdby",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "50a1ca52-4777-46ef-8f66-018177f57c2f",
+              "Value": "(A:TRANSPONDER STATE:1,Enum)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 7",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "de5bb556-1a0e-4a15-a30b-ac388f8b8fb9",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Led on",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "3",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "50a1ca52-4777-46ef-8f66-018177f57c2f",
+              "Value": "(A:TRANSPONDER STATE:1,Enum)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 6",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "2c2bf86f-2a2b-42f8-b88c-95f1c6f4f72a",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Led alt",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "4",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "50a1ca52-4777-46ef-8f66-018177f57c2f",
+              "Value": "(A:TRANSPONDER IDENT:1, Bool)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-shift_595",
+            "Pin": "Output 5",
+            "Address": "r-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "r-shift_595",
+          "GUID": "c4f564bb-69ab-4b64-9a9f-c2e1a91ad054",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Led ident",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-disp_1637",
+            "DisplayLedAddress": "r-disp_1637",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 4,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-disp_1637",
+          "GUID": "baed7826-19e2-4424-a769-cfed9fffca04",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Display - full",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ],
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$/1000",
+                "Active": false
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-disp_1637",
+            "DisplayLedAddress": "r-disp_1637",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 4,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "3"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-disp_1637",
+          "GUID": "12446bcf-6104-45ee-8efd-c1889a35b94d",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Display - decimal 1",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "2",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-disp_1637",
+            "DisplayLedAddress": "r-disp_1637",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 4,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "2"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-disp_1637",
+          "GUID": "feccfd97-9f8a-4725-9e38-2365b067b58e",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Display - decimal 2",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "3",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-disp_1637",
+            "DisplayLedAddress": "r-disp_1637",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 4,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "1"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-disp_1637",
+          "GUID": "5f046602-a4c3-4e5e-a7c6-24becbba9ed8",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Display - decimal 3",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "4",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "SimConnectValue": {
+              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "Value": "(A:TRANSPONDER CODE:1,number)",
+              "VarType": 2
+            },
+            "Type": "SimConnectSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 8888.0
+          },
+          "Device": {
+            "Name": "r-disp_1637",
+            "DisplayLedAddress": "r-disp_1637",
+            "DisplayLedConnector": 1,
+            "DisplayLedModuleSize": 4,
+            "DisplayLedPadding": false,
+            "DisplayLedPaddingChar": "0",
+            "DisplayLedDigits": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "DisplayLedDecimalPoints": [
+              "0"
+            ],
+            "DisplayLedReverseDigits": false,
+            "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
+            "Type": "LedModule"
+          },
+          "DeviceType": "Display Module",
+          "DeviceName": "r-disp_1637",
+          "GUID": "6b928ffc-c71e-4d7c-b8f2-5ad3d5eae944",
+          "Active": true,
+          "Name": "RADIO - SQWAK - Display - decimal 4",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "r_var_caret_pos_sqwak",
+              "Operand": "=",
+              "Value": "5",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_bright_leds",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "r-pin_pwm",
+            "Pin": "r-pin_pwm",
+            "Brightness": 255,
+            "PwmMode": true,
+            "Type": "Output"
+          },
+          "DeviceType": "Output",
+          "DeviceName": "r-pin_pwm",
+          "GUID": "9eeefda2-7a78-444d-b7de-7b95db4a18f8",
+          "Active": true,
+          "Name": "RADIO - Bright Leds - Pwm",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "220",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_leds",
+                "Expression": "Max($-25, 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "onRight": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_leds",
+                "Expression": "Min($+25,254)"
+              },
+              "Type": "VariableInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-bright_leds"
+          },
+          "GUID": "ddf29b69-8008-4f62-8cb2-6747f9ae7ffc",
+          "Active": true,
+          "Name": "RADIO - Bright Leds - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_displays",
+                "Expression": "Max($-1, 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "onRight": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_displays",
+                "Expression": "Min($+1, 15)"
+              },
+              "Type": "VariableInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-bright-max7219"
+          },
+          "GUID": "8d9221f8-407f-4601-8699-e6b61815f161",
+          "Active": true,
+          "Name": "RADIO - Bright Displays - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_sqwak",
+                "Expression": "Max($-1, 1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "onRight": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "r_var_bright_sqwak",
+                "Expression": "Min($+1, 15)"
+              },
+              "Type": "VariableInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "r-bright-1637"
+          },
+          "GUID": "221a172d-52aa-4582-8ad8-76b8d4871522",
+          "Active": true,
+          "Name": "RADIO - Bright Sqwak - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_bright_displays",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+          "Active": true,
+          "Name": "RADIO - VARS - r_var_bright_displays",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "15",
+                "IfValue": "15",
+                "ElseValue": "",
+                "Active": true
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "2",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_bright_sqwak",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "caa98689-6654-4b34-9308-d4cfbb29b867",
+          "Active": true,
+          "Name": "RADIO - VARS - r_var_bright_sqwak",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "5",
+                "ElseValue": "",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_transponder_mode",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "8fdb7a9d-fb60-421a-bb24-25b4b2bd6514",
+          "Active": true,
+          "Name": "RADIO - VARS - r_var_transponder_mode",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_caret_pos_adf",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "bee44f5e-1a62-4f21-878b-eca634ee8fdb",
+          "Active": true,
+          "Name": "RADIO - VARS - r_var_caret_pos_adf",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          }
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.10"
+}

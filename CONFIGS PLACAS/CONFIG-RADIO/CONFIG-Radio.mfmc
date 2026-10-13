@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ModuleType>MobiFlight Mega</ModuleType>
+  <ModuleName>RADIO</ModuleName>
+  <PowerSavingTime>600</PowerSavingTime>
+  <Encoder Name="r-com_enc1" PinLeft="51" PinRight="53" EncoderType="1" />
+  <Encoder Name="r-com_enc2" PinLeft="47" PinRight="49" EncoderType="1" />
+  <Button Name="r-com_push1" Pin="32" />
+  <Button Name="r-com_push2" Pin="34" />
+  <Encoder Name="r-nav_enc1" PinLeft="43" PinRight="45" EncoderType="1" />
+  <Encoder Name="r-nav_enc2" PinLeft="39" PinRight="41" EncoderType="1" />
+  <Button Name="r-nav_push1" Pin="36" />
+  <Button Name="r-nav_push2" Pin="38" />
+  <Encoder Name="r-adf_enc" PinLeft="23" PinRight="25" EncoderType="1" />
+  <Button Name="r-adf_push1" Pin="16" />
+  <Button Name="r-adf_push2" Pin="26" />
+  <Encoder Name="r-sqwak_enc" PinLeft="18" PinRight="19" EncoderType="1" />
+  <Button Name="r-sqwak_push1" Pin="17" />
+  <Button Name="r-sqwak_push2" Pin="15" />
+  <Button Name="r-sqwak_push3" Pin="24" />
+  <LedModule Name="r-max_7219_1" ModelType="0" DinPin="37" ClsPin="35" ClkPin="33" Brightness="4" NumModules="6" />
+  <LedModule Name="r-max_7219_2" ModelType="0" DinPin="31" ClsPin="29" ClkPin="27" Brightness="4" NumModules="3" />
+  <LedModule Name="r-disp_1637" ModelType="253" DinPin="30" ClsPin="0" ClkPin="28" Brightness="4" NumModules="1" />
+  <Encoder Name="r-bright-max7219" PinLeft="52" PinRight="44" EncoderType="1" />
+  <Encoder Name="r-bright_leds" PinLeft="42" PinRight="40" EncoderType="1" />
+  <Encoder Name="r-bright-1637" PinLeft="48" PinRight="50" EncoderType="1" />
+  <Output Name="r-pin_pwm" Pin="46" />
+  <ShiftRegister Name="r-shift_595" LatchPin="68" ClockPin="67" DataPin="69" NumModules="1" />
+</Config>

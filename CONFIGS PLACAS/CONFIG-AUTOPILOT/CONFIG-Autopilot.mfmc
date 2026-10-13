@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ModuleType>MobiFlight Mega</ModuleType>
+  <ModuleName>AUTOPILOT</ModuleName>
+  <PowerSavingTime>600</PowerSavingTime>
+  <ShiftRegister Name="a-shift_595" LatchPin="36" ClockPin="32" DataPin="34" NumModules="3" />
+  <Output Name="a-pin_pwm" Pin="7" />
+  <LedModule Name="a-max_7219" ModelType="0" DinPin="24" ClsPin="19" ClkPin="18" Brightness="15" NumModules="6" />
+  <Encoder Name="a-ap_speed_enc" PinLeft="25" PinRight="23" EncoderType="1" />
+  <Button Name="a-ap_speed_push" Pin="27" />
+  <Button Name="a-ap_speed_pull" Pin="29" />
+  <Encoder Name="a-ap_alt_enc" PinLeft="3" PinRight="4" EncoderType="1" />
+  <Button Name="a-ap_alt_push" Pin="54" />
+  <Button Name="a-ap_alt_pull" Pin="2" />
+  <Encoder Name="a-ap_heading_enc" PinLeft="15" PinRight="16" EncoderType="1" />
+  <Button Name="a-ap_headin_push" Pin="55" />
+  <Button Name="a-ap_headin_pull" Pin="14" />
+  <Encoder Name="a-ap_vs_enc" PinLeft="5" PinRight="6" EncoderType="1" />
+  <Button Name="a-ap_vs_push" Pin="17" />
+  <Button Name="a-ap_vs_pull" Pin="22" />
+  <Encoder Name="a-ap_nav_enc" PinLeft="26" PinRight="30" EncoderType="1" />
+  <Button Name="a-ap_nav_push" Pin="28" />
+  <Encoder Name="a-baro_enc" PinLeft="62" PinRight="63" EncoderType="1" />
+  <Button Name="a-baro_push" Pin="64" />
+  <Button Name="a-ap_ap_push" Pin="31" />
+  <Button Name="a-auto_thrt_push" Pin="35" />
+  <Button Name="a-brake_push" Pin="33" />
+  <Button Name="a-reverse_push" Pin="37" />
+  <Button Name="a-gears_up_push" Pin="39" />
+  <Button Name="a-gears_dow_push" Pin="41" />
+  <Button Name="a-flaps_up_push" Pin="43" />
+  <Button Name="a-flaps_dow_push" Pin="45" />
+  <Button Name="a-spoiler_u_push" Pin="47" />
+  <Button Name="a-spoil_dw_push" Pin="49" />
+  <Encoder Name="a-trim_rudder_enc" PinLeft="52" PinRight="50" EncoderType="1" />
+  <Button Name="a-trim_rudde_push" Pin="65" />
+  <Encoder Name="a-trim_elev_enc" PinLeft="46" PinRight="44" EncoderType="1" />
+  <Button Name="a-trim_elev_push" Pin="48" />
+  <Encoder Name="a-trim_aile_enc" PinLeft="40" PinRight="38" EncoderType="1" />
+  <Button Name="a-trim_aile_push" Pin="42" />
+  <Button Name="a-light_nav_push" Pin="61" />
+  <Button Name="a-light_beac_push" Pin="60" />
+  <Button Name="a-light_taxi_push" Pin="59" />
+  <Button Name="a-light_strb_push" Pin="53" />
+  <Button Name="a-light_land_push" Pin="51" />
+  <Encoder Name="a-bright_max7219" PinLeft="69" PinRight="68" EncoderType="1" />
+  <Encoder Name="a-bright_leds" PinLeft="67" PinRight="66" EncoderType="1" />
+</Config>
