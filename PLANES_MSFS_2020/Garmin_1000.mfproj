@@ -1,0 +1,1924 @@
+{
+  "Name": "GARMIN 1000",
+  "ConfigFiles": [
+    {
+      "Label": "New file",
+      "ReferenceOnly": false,
+      "EmbedContent": true,
+      "ConfigItems": [
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_PFD_FMS_Lower_DEC)",
+              "PresetId": "22c0671b-e21b-4dad-a552-b0d410f88f70",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_PFD_FMS_Lower_INC)",
+              "PresetId": "a7e26b80-418a-4200-b576-28b50741d3e3",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_rudder_enc"
+          },
+          "GUID": "c7d33bd5-5082-47ff-b530-2800c19d4381",
+          "Active": true,
+          "Name": "G1000 - PFD - Fms perilla grande- Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_MFD_FMS_Lower_DEC)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_MFD_FMS_Lower_INC)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_rudder_enc"
+          },
+          "GUID": "1b7b6ac4-8686-4988-b6b6-cef8d1864af9",
+          "Active": true,
+          "Name": "G1000 - MFD - Fms perilla grande- Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_PFD_FMS_Upper_DEC)",
+              "PresetId": "38c75d3c-023b-49c9-810c-cd429107c321",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_PFD_FMS_Upper_INC)",
+              "PresetId": "e6fa50a6-17d7-491b-8c8f-a035410ae388",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_elev_enc"
+          },
+          "GUID": "26f2d583-fcda-4e49-accd-f36d780f2776",
+          "Active": true,
+          "Name": "G1000 - PFD - Fms perilla pequeña - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_MFD_FMS_Upper_DEC)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_MFD_FMS_Upper_INC)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-trim_elev_enc"
+          },
+          "GUID": "d3a53579-316b-46dc-b052-21dd5d8dd392",
+          "Active": true,
+          "Name": "G1000 - MFD - Fms perilla pequeña - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onLongRelease": {
+              "Command": "(>H:AS1000_PFD_FMS_Upper_PUSH)",
+              "PresetId": "fc706663-24cf-4350-a9b7-35e4e1c6b7f8",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-trim_elev_push"
+          },
+          "GUID": "2e816c30-7f92-4bca-8a72-ae05717d49c2",
+          "Active": true,
+          "Name": "G1000 - PFD - Fms perilla pequeña - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onLongRelease": {
+              "Command": "(>H:AS1000_MFD_FMS_Upper_PUSH)",
+              "PresetId": "fc706663-24cf-4350-a9b7-35e4e1c6b7f8",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-trim_elev_push"
+          },
+          "GUID": "8fdcbd39-feed-4028-a101-acf9216b3b8d",
+          "Active": true,
+          "Name": "G1000 - MFD - Fms perilla pequeña - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_1)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-brake_push"
+          },
+          "GUID": "42b2cdca-a5f3-4c88-8576-a1267cbb1e69",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_1)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-brake_push"
+          },
+          "GUID": "0ec8ff76-8cd1-4cef-992e-63e43f64e0a7",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 1",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_2)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-reverse_push"
+          },
+          "GUID": "3883ab03-ce50-45e7-8440-e8b930c048e4",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_2)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-reverse_push"
+          },
+          "GUID": "4ae32849-b0d7-40c1-9199-96dad17f43c2",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 2",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_3)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_dow_push"
+          },
+          "GUID": "b6651d6a-eb88-40e2-90e2-733a7fe98210",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_3)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_dow_push"
+          },
+          "GUID": "566e2a33-be6b-4b4f-9bd5-98e11c08650b",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 3",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_4)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-flaps_dow_push"
+          },
+          "GUID": "65a29524-4e91-4cdf-b8ca-5bd6a6a6cbad",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_4)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-flaps_dow_push"
+          },
+          "GUID": "7bd95d6d-265d-49ef-b518-39702a2c95f7",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 4",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_5)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-spoil_dw_push"
+          },
+          "GUID": "63fd0db8-727d-447a-8768-9e82a20e8b02",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 5",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_5)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-spoil_dw_push"
+          },
+          "GUID": "14055bf5-86b3-4523-8980-7d90d414e15e",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 5",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_6)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_nav_push"
+          },
+          "GUID": "3bb8d0bb-885b-430b-a36a-02c70321d962",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 6",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_6)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_nav_push"
+          },
+          "GUID": "7eee9953-c9d7-4427-90cc-d6cc3f0618d8",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 6",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_7)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_beac_push"
+          },
+          "GUID": "dac50beb-ce99-41e3-b235-b634ed698cef",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 7",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_7)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_beac_push"
+          },
+          "GUID": "5114cbe3-2b0e-44ff-8e36-45bc2d667f62",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 7",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_8)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_taxi_push"
+          },
+          "GUID": "3c170826-51d2-4655-874b-d098df59825a",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 8",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_8)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_taxi_push"
+          },
+          "GUID": "8c8cad35-ac7e-4aa8-818d-19b0ae8769a8",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 8",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_9)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_strb_push"
+          },
+          "GUID": "4f0834e6-d754-4d86-ab1d-2d77c6b73fbd",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 9",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_9)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_strb_push"
+          },
+          "GUID": "be04772c-fdb4-40f3-8e5d-39a0d9d28cd8",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 9",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_10)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_land_push"
+          },
+          "GUID": "477f49b5-a4aa-4833-bc0b-273e55ae13ee",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 10",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_SOFTKEYS_10)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_land_push"
+          },
+          "GUID": "2a4bb16b-f16c-478a-8cf6-541b6c29939c",
+          "Active": true,
+          "Name": "G1000 - MFD - Softkey 10",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_FPL_Push)",
+              "PresetId": "22812c0c-f2f4-419c-b12c-0d5889752463",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_push"
+          },
+          "GUID": "b18e5a91-ece2-482a-8413-03b175109bdb",
+          "Active": true,
+          "Name": "G1000 - PFD - FPL PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_FPL_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_push"
+          },
+          "GUID": "96c22e44-db01-41b8-a77e-7f532bf0380c",
+          "Active": true,
+          "Name": "G1000 - MFD - FPL PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_ENT_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_vs_push"
+          },
+          "GUID": "7c6764eb-9582-45ed-9bec-d7de3587dd8b",
+          "Active": true,
+          "Name": "G1000 - PFD - ENT PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_ENT_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_vs_push"
+          },
+          "GUID": "2964ec1b-b5cc-4a60-ab02-a9d1b37a4e25",
+          "Active": true,
+          "Name": "G1000 - MFD - ENT PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_CLR)",
+              "PresetId": "dc6ffbf7-9ead-421c-850c-b3ac8198041f",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_pull"
+          },
+          "GUID": "6892ec6d-49db-4eae-be05-4dd4304ac843",
+          "Active": true,
+          "Name": "G1000 - PFD - CLR PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_CLR)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_headin_pull"
+          },
+          "GUID": "c5c22c8a-863e-40f9-9dbc-65d9bbd5bbb2",
+          "Active": true,
+          "Name": "G1000 - MFD - CLR PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_DIRECTTO)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_ap_push"
+          },
+          "GUID": "f701a831-35f8-47d6-b4a9-4a777e4a7767",
+          "Active": true,
+          "Name": "G1000 - PFD - DIR PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_DIRECTTO)",
+              "PresetId": "498f733a-6718-4228-88dd-747cf04271ee",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_ap_push"
+          },
+          "GUID": "3a2a33e4-e5e4-45da-9ca2-2a0ae8aa0338",
+          "Active": true,
+          "Name": "G1000 - MFD - DIR PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_PROC_Push)",
+              "PresetId": "cdeef2be-8be8-440f-91d8-d138f238fdc6",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-auto_thrt_push"
+          },
+          "GUID": "513b824c-b431-466a-a374-179d1426e040",
+          "Active": true,
+          "Name": "G1000 - PFD - PROC PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_PROC_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-auto_thrt_push"
+          },
+          "GUID": "685ab82f-51d6-45dd-8d8e-09a91f6e431b",
+          "Active": true,
+          "Name": "G1000 - MFD - PROC PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_MENU_Push)",
+              "PresetId": "3824ae98-519c-40ef-b083-bf1d9fd3d451",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_up_push"
+          },
+          "GUID": "e6cafc7b-8c16-49d3-95fd-35376b1ff679",
+          "Active": true,
+          "Name": "G1000 - PFD - MENU PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_MENU_Push)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-gears_up_push"
+          },
+          "GUID": "9edaceb8-4b7a-4f2a-9587-5d0bdce1a5e9",
+          "Active": true,
+          "Name": "G1000 - MFD - MENU PUSH",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_PFD_RANGE_DEC)",
+              "PresetId": "f5754549-83b4-4a1b-9ef6-21fe444ceece",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_PFD_RANGE_INC)",
+              "PresetId": "a209be51-8652-4265-bf3c-2863b5b282b3",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_nav_enc"
+          },
+          "GUID": "cea257d8-3355-45a9-addc-34ac481f5bcb",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "encoder": {
+            "onLeft": {
+              "Command": "(>H:AS1000_MFD_RANGE_DEC)",
+              "PresetId": "f5754549-83b4-4a1b-9ef6-21fe444ceece",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "onRight": {
+              "Command": "(>H:AS1000_MFD_RANGE_INC)",
+              "PresetId": "a209be51-8652-4265-bf3c-2863b5b282b3",
+              "Type": "MSFS2020CustomInputAction"
+            }
+          },
+          "Device": {
+            "Type": "Encoder",
+            "Name": "a-ap_nav_enc"
+          },
+          "GUID": "dafd393b-65d2-4b4d-8023-1c5129d13544",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Encoder",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_JOYSTICK_PUSH)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_nav_push"
+          },
+          "GUID": "e2b00150-df31-431a-baaa-133ec6db0c6d",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_JOYSTICK_PUSH)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_nav_push"
+          },
+          "GUID": "9b1467cf-1696-415d-b50c-12b93926d0eb",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_JOYSTICK_LEFT)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_pull"
+          },
+          "GUID": "48596e53-3956-45c4-8f22-cd6329230ed2",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Left Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_JOYSTICK_LEFT)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 2000,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_pull"
+          },
+          "GUID": "3b1aa67d-1945-435d-a553-9628fbe032cc",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Left Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_JOYSTICK_RIGHT)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_pull"
+          },
+          "GUID": "94093f3c-d012-4870-9fbf-ac48fcee0fd1",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Right Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_JOYSTICK_RIGHT)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_pull"
+          },
+          "GUID": "ef4aa246-d1da-44f9-b176-f1d3dfbc38d7",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Right Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_JOYSTICK_UP)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_push"
+          },
+          "GUID": "482b6849-450c-456f-aaf0-868887db0859",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Up Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_JOYSTICK_UP)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_speed_push"
+          },
+          "GUID": "e4ee14c6-0f5f-403d-9f04-d8ff50f4b2d1",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Up Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_PFD_JOYSTICK_DOWN)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_push"
+          },
+          "GUID": "b9afea5f-2fe9-4845-8f0b-e26055b30668",
+          "Active": true,
+          "Name": "G1000 - PFD - Range Joystik - Down Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
+              "Command": "(>H:AS1000_MFD_JOYSTICK_DOWN)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-ap_alt_push"
+          },
+          "GUID": "f47ddb1f-e2f6-4d57-bbfe-9030068976fc",
+          "Active": true,
+          "Name": "G1000 - MFD - Range Joystik - Down Push",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "1",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onPress": {
+              "Variable": {
+                "TYPE": "number",
+                "Name": "is_mfd",
+                "Expression": "if($=1,0,1)"
+              },
+              "Type": "VariableInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-baro_push"
+          },
+          "GUID": "a087705e-5bc4-443c-ab6c-00c03f784f01",
+          "Active": true,
+          "Name": "G1000 - BUTTON SWAP PFD_MFD_Swap",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "is_mfd",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "7699dc81-39d8-444f-93a6-7938da6dcddb",
+          "Active": true,
+          "Name": "VAR is_mfd",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "is_mfd",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 0.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 20",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "3387237c-7102-4524-b91f-de03bf5bf39f",
+          "Active": true,
+          "Name": "G1000 - PFD - LED",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "is_mfd",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "Device": {
+            "Name": "a-shift_595",
+            "Pin": "Output 22",
+            "Address": "a-shift_595",
+            "Brightness": 255,
+            "PWM": false,
+            "Type": "ShiftRegister"
+          },
+          "DeviceType": "ShiftRegister",
+          "DeviceName": "a-shift_595",
+          "GUID": "6e4a9d66-20d6-4129-aa3a-265436851be7",
+          "Active": true,
+          "Name": "G1000 - PFD - LED",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "1",
+                "IfValue": "1",
+                "ElseValue": "0",
+                "Active": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "Sim": "msfs",
+  "Aircraft": [
+    {
+      "Name": "Generic",
+      "Vendor": "Microsoft"
+    }
+  ],
+  "Features": {
+    "FSUIPC": false,
+    "ProSim": false
+  },
+  "_version": "0.10"
+}
