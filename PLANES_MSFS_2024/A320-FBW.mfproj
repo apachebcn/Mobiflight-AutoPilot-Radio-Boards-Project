@@ -4602,7 +4602,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4618,7 +4618,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
@@ -4664,7 +4664,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4679,7 +4679,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
@@ -4718,7 +4718,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4733,7 +4733,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
@@ -4772,7 +4772,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4787,7 +4787,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
@@ -4826,7 +4826,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4841,7 +4841,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
