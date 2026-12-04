@@ -3071,7 +3071,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "UUID": "0",
               "Value": "(A:COM STANDBY FREQUENCY:1,KHz)",
               "VarType": 2
             },
@@ -3101,7 +3101,7 @@
               "3"
             ],
             "DisplayLedReverseDigits": false,
-            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "DisplayLedBrightnessReference": "4d16a96a-c130-4d4d-b935-f6325bf0dfd6",
             "Type": "LedModule"
           },
           "DeviceType": "Display Module",
@@ -3183,7 +3183,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "0c6afa60-4a6e-405d-91a5-1d7ba95bfe11",
+              "UUID": "0",
               "Value": "(A:COM STANDBY FREQUENCY:2,KHz)",
               "VarType": 2
             },
@@ -3213,7 +3213,7 @@
               "3"
             ],
             "DisplayLedReverseDigits": false,
-            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "DisplayLedBrightnessReference": "4d16a96a-c130-4d4d-b935-f6325bf0dfd6",
             "Type": "LedModule"
           },
           "DeviceType": "Display Module",
@@ -3449,7 +3449,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "UUID": "-",
               "Value": "",
               "VarType": 2
             },
@@ -3477,7 +3477,7 @@
             ],
             "DisplayLedDecimalPoints": [],
             "DisplayLedReverseDigits": false,
-            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "DisplayLedBrightnessReference": "4d16a96a-c130-4d4d-b935-f6325bf0dfd6",
             "Type": "LedModule"
           },
           "DeviceType": "Display Module",
@@ -3559,7 +3559,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "73a2f48d-d613-4b7b-b30d-8065bc150f98",
+              "UUID": "-",
               "Value": "",
               "VarType": 2
             },
@@ -3589,7 +3589,7 @@
               "3"
             ],
             "DisplayLedReverseDigits": false,
-            "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+            "DisplayLedBrightnessReference": "4d16a96a-c130-4d4d-b935-f6325bf0dfd6",
             "Type": "LedModule"
           },
           "DeviceType": "Display Module",
@@ -4558,7 +4558,7 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "db3bd1a4-4c3c-4e3e-a9aa-3480bf0f4a70",
+              "UUID": "0",
               "Value": "(A:TRANSPONDER CODE:1,number)",
               "VarType": 2
             },
@@ -4601,8 +4601,8 @@
             {
               "Type": "variable",
               "Ref": "r_var_caret_pos_sqwak",
-              "Operand": "=",
-              "Value": "1",
+              "Operand": "<",
+              "Value": "2",
               "Logic": "and",
               "Active": true
             }
@@ -5014,6 +5014,67 @@
               }
             ]
           }
+        },
+        {
+          "Source": {
+            "MobiFlightVariable": {
+              "TYPE": "number",
+              "Name": "r_var_bright_pasive_displays",
+              "Expression": "$"
+            },
+            "Type": "VariableSource"
+          },
+          "TestValue": {
+            "type": 1,
+            "Float64": 1.0
+          },
+          "DeviceType": "-",
+          "GUID": "4d16a96a-c130-4d4d-b935-f6325bf0dfd6",
+          "Active": true,
+          "Name": "RADIO - VARS - r_var_bright_pasive_displays",
+          "Type": "OutputConfigItem",
+          "Controller": {
+            "Name": "RADIO",
+            "Serial": "SN-DE8-BE0"
+          },
+          "Modifiers": {
+            "Items": [
+              {
+                "Type": "Transformation",
+                "Expression": "$A-1",
+                "Active": false
+              },
+              {
+                "Type": "Comparison",
+                "Operand": ">",
+                "Value": "15",
+                "IfValue": "15",
+                "ElseValue": "",
+                "Active": false
+              },
+              {
+                "Type": "Comparison",
+                "Operand": "=",
+                "Value": "0",
+                "IfValue": "2",
+                "ElseValue": "",
+                "Active": false
+              },
+              {
+                "Type": "Transformation",
+                "Expression": "$1",
+                "Active": true
+              }
+            ]
+          },
+          "ConfigRefs": [
+            {
+              "Active": true,
+              "Ref": "4ac54e20-6808-4da4-ad60-0a548be2807b",
+              "Placeholder": "A",
+              "TestValue": "1"
+            }
+          ]
         },
         {
           "Source": {
