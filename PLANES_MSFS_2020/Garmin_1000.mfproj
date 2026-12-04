@@ -927,6 +927,41 @@
         {
           "button": {
             "onRelease": {
+              "Command": "(>H:AS1000_PFD_SOFTKEYS_10)",
+              "PresetId": "",
+              "Type": "MSFS2020CustomInputAction"
+            },
+            "LongReleaseDelay": 350,
+            "HoldDelay": 350,
+            "RepeatDelay": 0
+          },
+          "Device": {
+            "Type": "Button",
+            "Name": "a-light_land_push"
+          },
+          "GUID": "4fc2e50d-4e95-4f08-a925-b9cea8da708f",
+          "Active": true,
+          "Name": "G1000 - PFD - Softkey 11",
+          "Type": "InputConfigItem",
+          "Controller": {
+            "Name": "AUTOPILOT",
+            "Serial": "SN-78B-059"
+          },
+          "Preconditions": [
+            {
+              "Type": "variable",
+              "Ref": "is_mfd",
+              "Pin": "",
+              "Operand": "=",
+              "Value": "0",
+              "Logic": "and",
+              "Active": true
+            }
+          ]
+        },
+        {
+          "button": {
+            "onRelease": {
               "Command": "(>H:AS1000_PFD_FPL_Push)",
               "PresetId": "22812c0c-f2f4-419c-b12c-0d5889752463",
               "Type": "MSFS2020CustomInputAction"
