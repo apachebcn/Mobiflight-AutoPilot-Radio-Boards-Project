@@ -4388,7 +4388,7 @@
             "DisplayLedAddress": "r-disp_1637",
             "DisplayLedConnector": 1,
             "DisplayLedModuleSize": 4,
-            "DisplayLedPadding": false,
+            "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
             "DisplayLedDigits": [
               "0",
