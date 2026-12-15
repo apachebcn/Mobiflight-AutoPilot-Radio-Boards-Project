@@ -112,8 +112,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "1f4dbe8f-c9c8-4240-bb54-00dd221180d2",
           "Active": true,
           "Name": "AP - Speed - Led",
@@ -150,9 +148,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 1,
+            "Name": "a-max_7219:1",
+            "DisplayLedAddress": "a-max_7219:1",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": " ",
@@ -167,8 +164,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "3d1f0b85-9d13-45f8-8290-1b28baac0c40",
           "Active": true,
           "Name": "AP - Speed - Pantalla 1",
@@ -218,9 +213,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 1,
+            "Name": "a-max_7219:1",
+            "DisplayLedAddress": "a-max_7219:1",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -235,8 +229,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "a4cddbe7-6ae3-4dde-8868-a872a55864c6",
           "Active": true,
           "Name": "AP - Speed - Pantalla 2",
@@ -379,8 +371,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "fed26e7a-655c-4c62-a80f-a9096ff8643d",
           "Active": true,
           "Name": "AP - Alt - Led",
@@ -417,9 +407,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 3,
+            "Name": "a-max_7219:3",
+            "DisplayLedAddress": "a-max_7219:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -434,8 +423,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "b91a3e83-ac62-4cac-ae72-da6feed0a09f",
           "Active": true,
           "Name": "AP - Alt - Pantalla 1",
@@ -485,9 +472,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 3,
+            "Name": "a-max_7219:3",
+            "DisplayLedAddress": "a-max_7219:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -502,8 +488,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "919b1076-ad31-4fd1-9709-7646d27cf4e6",
           "Active": true,
           "Name": "AP - Alt - Pantalla 2",
@@ -643,8 +627,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "0ca68b5b-89ff-4947-a39e-5019818f3178",
           "Active": true,
           "Name": "AP - Heading - Led",
@@ -681,9 +663,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 2,
+            "Name": "a-max_7219:2",
+            "DisplayLedAddress": "a-max_7219:2",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": " ",
@@ -698,8 +679,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "eaba026e-89dd-4c4b-874c-d290402f2587",
           "Active": true,
           "Name": "AP - Heading - Pantalla 1",
@@ -749,9 +728,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 2,
+            "Name": "a-max_7219:2",
+            "DisplayLedAddress": "a-max_7219:2",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -766,8 +744,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "4d24154e-e9cd-4573-b852-aa96295c79d7",
           "Active": true,
           "Name": "AP - Heading - Pantalla 2",
@@ -902,8 +878,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "f10e9aac-44d9-4946-ad8b-a5525f49aced",
           "Active": true,
           "Name": "AP - Vs - Led",
@@ -940,9 +914,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 4,
+            "Name": "a-max_7219:4",
+            "DisplayLedAddress": "a-max_7219:4",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": " ",
@@ -957,8 +930,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "3a7d6472-bf1e-4903-90a6-410326f1dfd5",
           "Active": true,
           "Name": "AP - Vs - Pantalla 1",
@@ -1013,9 +984,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 4,
+            "Name": "a-max_7219:4",
+            "DisplayLedAddress": "a-max_7219:4",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -1030,8 +1000,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "bbd67055-c2c2-4892-aac0-a17c01906403",
           "Active": true,
           "Name": "AP - Vs - Pantalla 2",
@@ -1147,8 +1115,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "0c57dcf1-80b4-4f78-9c09-f89040c19dd0",
           "Active": false,
           "Name": "AP - Nav - Led",
@@ -1185,9 +1151,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 5,
+            "Name": "a-max_7219:5",
+            "DisplayLedAddress": "a-max_7219:5",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": " ",
@@ -1202,8 +1167,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "6775fef4-9829-4626-b394-6fa65c041c73",
           "Active": true,
           "Name": "AP - Nav - Pantalla 1",
@@ -1248,9 +1211,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 5,
+            "Name": "a-max_7219:5",
+            "DisplayLedAddress": "a-max_7219:5",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -1265,8 +1227,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "b632e148-face-41ad-8820-6bce1659d4e8",
           "Active": true,
           "Name": "AP - Nav - Pantalla 2",
@@ -1299,23 +1259,23 @@
         {
           "encoder": {
             "onLeft": {
-              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_DEC)",
-              "PresetId": "7fd22973-4037-4bcd-974e-575b64bcdb86",
+              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)",
+              "PresetId": "",
               "Type": "MSFS2020CustomInputAction"
             },
             "onLeftFast": {
-              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n",
-              "PresetId": "7fd22973-4037-4bcd-974e-575b64bcdb86",
+              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_L_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n(>K:A32NX.FCU_EFIS_R_BARO_DEC)\n\n",
+              "PresetId": "",
               "Type": "MSFS2020CustomInputAction"
             },
             "onRight": {
-              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_INC)",
-              "PresetId": "12b4b4a3-f1f9-4392-b403-e5ec15bd8582",
+              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)",
+              "PresetId": "",
               "Type": "MSFS2020CustomInputAction"
             },
             "onRightFast": {
-              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n",
-              "PresetId": "12b4b4a3-f1f9-4392-b403-e5ec15bd8582",
+              "Command": "(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_L_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n(>K:A32NX.FCU_EFIS_R_BARO_INC)\n",
+              "PresetId": "",
               "Type": "MSFS2020CustomInputAction"
             }
           },
@@ -1371,9 +1331,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 6,
+            "Name": "a-max_7219:6",
+            "DisplayLedAddress": "a-max_7219:6",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": " ",
@@ -1388,8 +1347,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "8bb07a4d-f57d-4bb9-bb35-3f1b0f8544d9",
           "Active": true,
           "Name": "AP - Baro - Pantalla 1",
@@ -1439,9 +1396,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "a-max_7219",
-            "DisplayLedAddress": "a-max_7219",
-            "DisplayLedConnector": 6,
+            "Name": "a-max_7219:6",
+            "DisplayLedAddress": "a-max_7219:6",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -1456,8 +1412,6 @@
             "DisplayLedBrightnessReference": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "a-max_7219",
           "GUID": "c373c8a1-7a25-4df6-afac-032efde20b1f",
           "Active": true,
           "Name": "AP - Baro - Pantalla 2",
@@ -1537,8 +1491,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "f3a48484-5241-4c02-994b-d09da6cb9203",
           "Active": true,
           "Name": "AP - AutoPilot - Led",
@@ -1605,8 +1557,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "30c294b1-b3f4-445d-b01d-a393791f3306",
           "Active": true,
           "Name": "AP - AutoThrottle - Led",
@@ -1661,8 +1611,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "aca2acc5-9866-469f-b3f8-c46d6426a369",
           "Active": true,
           "Name": "AP - Parking Brake - Led",
@@ -1729,8 +1677,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "fae7854f-c977-431f-ac84-52744a49e2ae",
           "Active": true,
           "Name": "AP - Reverse - Led",
@@ -1821,8 +1767,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "efbdfec3-fbed-47f7-96e8-22c74d940b1a",
           "Active": true,
           "Name": "AP - Gears - Led",
@@ -1865,8 +1809,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "e70b70ce-6f08-435a-85d9-2dffd2d2314d",
           "Active": false,
           "Name": "AP - Gears - Led",
@@ -1957,8 +1899,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "529f75a7-5b7d-4da2-8f2d-dc31f25a04e0",
           "Active": true,
           "Name": "AP - Flaps - Led",
@@ -2049,8 +1989,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "ee48667f-0d7d-4366-a438-3a95c0b21c33",
           "Active": true,
           "Name": "AP - Spoilers - Led",
@@ -2273,8 +2211,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "3449c389-30f0-49b3-9991-d72a782b1e3b",
           "Active": true,
           "Name": "AP - Caution Led",
@@ -2326,8 +2262,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "b2a33f38-d0f9-413b-a397-e4d9339f228c",
           "Active": true,
           "Name": "AP - Warning Led",
@@ -2403,8 +2337,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "7752913e-e1d3-40bb-bfb4-c697bee73d3d",
           "Active": true,
           "Name": "AP - Lights Nav - Led",
@@ -2471,8 +2403,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "7330060a-da41-47e8-88bc-bcc4e54f776d",
           "Active": true,
           "Name": "AP - Lights Beacon - Led",
@@ -2539,8 +2469,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "f82de816-2fe4-4b2d-a591-1d3425107ef7",
           "Active": true,
           "Name": "AP - Lights Taxi - Led",
@@ -2607,8 +2535,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "897c464a-9231-436d-bdcb-b8161ad79fd6",
           "Active": true,
           "Name": "AP - Lights Strobe - Led",
@@ -2675,8 +2601,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "a-shift_595",
           "GUID": "4bcf9b0f-3662-4b31-95b0-aa8962adbabf",
           "Active": true,
           "Name": "AP - Lights Land - Led",
@@ -2711,7 +2635,6 @@
             "type": 1,
             "Float64": 5.0
           },
-          "DeviceType": "-",
           "GUID": "c0f0d7a3-c3f2-4e09-82a0-3e95799c0275",
           "Active": true,
           "Name": "AP - VARS  - a_var_bright_displays",
@@ -2793,8 +2716,6 @@
             "PwmMode": true,
             "Type": "Output"
           },
-          "DeviceType": "Output",
-          "DeviceName": "a-pin_pwm",
           "GUID": "d1402c91-254c-4bd7-92cc-36c55a09a186",
           "Active": true,
           "Name": "AP - Bright Leds - Pwm",
@@ -2989,8 +2910,6 @@
             "PWM": true,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "302fa54e-558e-4774-a99e-6ddd152d61d1",
           "Active": true,
           "Name": "RADIO - COM1 active - Led",
@@ -3033,8 +2952,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "cd9346fd-ffbf-44c4-b76b-416483c4b547",
           "Active": true,
           "Name": "RADIO - COM2 active - Led",
@@ -3071,9 +2988,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 1,
+            "Name": "r-max_7219_1:1",
+            "DisplayLedAddress": "r-max_7219_1:1",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3092,8 +3008,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "f3850ac5-7be3-4cd1-badc-7e91b67cd4d7",
           "Active": true,
           "Name": "RADIO - COM1 active - Display",
@@ -3127,9 +3041,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 2,
+            "Name": "r-max_7219_1:2",
+            "DisplayLedAddress": "r-max_7219_1:2",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3148,8 +3061,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "e437e091-fb46-45e3-a67f-e74a7d12993d",
           "Active": true,
           "Name": "RADIO - COM1 pasive - Display",
@@ -3183,9 +3094,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_1:3",
+            "DisplayLedAddress": "r-max_7219_1:3",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3204,8 +3114,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "51eb5b27-b68c-4546-9750-6fb390c69ade",
           "Active": true,
           "Name": "RADIO - COM2 active - Display",
@@ -3239,9 +3147,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 4,
+            "Name": "r-max_7219_1:4",
+            "DisplayLedAddress": "r-max_7219_1:4",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3260,8 +3167,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "b5072ae1-4c5b-4e7b-b781-097d0d5a7233",
           "Active": true,
           "Name": "RADIO - COM2 pasive - Display",
@@ -3369,8 +3274,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "a5b4d7f7-f537-4543-a5b3-f5a663dcee49",
           "Active": false,
           "Name": "RADIO - NAV1 active - Led",
@@ -3413,8 +3316,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "7d1f6015-e3fd-4081-aa0a-a9fd41503dad",
           "Active": false,
           "Name": "RADIO - NAV2 active - Led",
@@ -3451,9 +3352,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 5,
+            "Name": "r-max_7219_1:5",
+            "DisplayLedAddress": "r-max_7219_1:5",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3470,8 +3370,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "47b538da-3b8b-4dc3-93e4-adee8e7818e8",
           "Active": true,
           "Name": "RADIO - NAV1 active - Display",
@@ -3505,9 +3403,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_1",
-            "DisplayLedAddress": "r-max_7219_1",
-            "DisplayLedConnector": 6,
+            "Name": "r-max_7219_1:6",
+            "DisplayLedAddress": "r-max_7219_1:6",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3524,8 +3421,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_1",
           "GUID": "18d91a8a-37d7-445a-98ab-a920afe746b5",
           "Active": false,
           "Name": "RADIO - NAV1 pasive - Display",
@@ -3559,9 +3454,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 1,
+            "Name": "r-max_7219_2:1",
+            "DisplayLedAddress": "r-max_7219_2:1",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3580,8 +3474,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "e52070c2-a056-4b6f-b917-7e12f572df2d",
           "Active": true,
           "Name": "RADIO - NAV2 active - Display",
@@ -3615,9 +3507,8 @@
             "String": "8.8.8.8.8.8.8.8.8"
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 2,
+            "Name": "r-max_7219_2:2",
+            "DisplayLedAddress": "r-max_7219_2:2",
             "DisplayLedModuleSize": 6,
             "DisplayLedPadding": false,
             "DisplayLedPaddingChar": "0",
@@ -3636,8 +3527,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "82893200-7f11-44d5-9e72-c722c124a5d9",
           "Active": false,
           "Name": "RADIO - NAV2 pasive - Display",
@@ -3809,9 +3698,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -3826,8 +3714,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "74af6f2c-eaae-4acd-9c1a-d71c4793e405",
           "Active": true,
           "Name": "RADIO - ADF active - Display",
@@ -3852,9 +3738,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -3869,8 +3754,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "526f4f37-c61e-4a6f-83de-6c3816194141",
           "Active": false,
           "Name": "RADIO - ADF pasive - Display - full",
@@ -3904,9 +3787,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -3923,8 +3805,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "c28de243-9e81-40e6-a812-7bb4becbe9d8",
           "Active": false,
           "Name": "RADIO - ADF pasive - Display - digit 1",
@@ -3958,9 +3838,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -3977,8 +3856,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "a185adc7-8b4d-40b6-96f1-958c06c74fb0",
           "Active": false,
           "Name": "RADIO - ADF pasive - Display - digit 2",
@@ -4012,9 +3889,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -4031,8 +3907,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "41621918-33f4-460c-b958-d22e9c9fe883",
           "Active": false,
           "Name": "RADIO - ADF pasive - Display - digit 3",
@@ -4066,9 +3940,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-max_7219_2",
-            "DisplayLedAddress": "r-max_7219_2",
-            "DisplayLedConnector": 3,
+            "Name": "r-max_7219_2:3",
+            "DisplayLedAddress": "r-max_7219_2:3",
             "DisplayLedModuleSize": 8,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": " ",
@@ -4085,8 +3958,6 @@
             "DisplayLedBrightnessReference": "4ac54e20-6808-4da4-ad60-0a548be2807b",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-max_7219_2",
           "GUID": "13de7e67-4754-44f5-96c7-7cb7f8d4f0aa",
           "Active": false,
           "Name": "RADIO - ADF pasive - Display - digit 4",
@@ -4456,8 +4327,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "c28eaf2d-d653-4d53-bba3-2a912654f03f",
           "Active": true,
           "Name": "RADIO - SQWAK - Led stdby",
@@ -4500,8 +4369,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "de5bb556-1a0e-4a15-a30b-ac388f8b8fb9",
           "Active": true,
           "Name": "RADIO - SQWAK - Led on",
@@ -4544,8 +4411,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "2c2bf86f-2a2b-42f8-b88c-95f1c6f4f72a",
           "Active": true,
           "Name": "RADIO - SQWAK - Led alt",
@@ -4588,8 +4453,6 @@
             "PWM": false,
             "Type": "ShiftRegister"
           },
-          "DeviceType": "ShiftRegister",
-          "DeviceName": "r-shift_595",
           "GUID": "c4f564bb-69ab-4b64-9a9f-c2e1a91ad054",
           "Active": true,
           "Name": "RADIO - SQWAK - Led ident",
@@ -4614,9 +4477,8 @@
             "String": "8.8.8.8."
           },
           "Device": {
-            "Name": "r-disp_1637",
-            "DisplayLedAddress": "r-disp_1637",
-            "DisplayLedConnector": 1,
+            "Name": "r-disp_1637:1",
+            "DisplayLedAddress": "r-disp_1637:1",
             "DisplayLedModuleSize": 4,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
@@ -4631,8 +4493,6 @@
             "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-disp_1637",
           "GUID": "baed7826-19e2-4424-a769-cfed9fffca04",
           "Active": true,
           "Name": "RADIO - SQWAK - Display - full",
@@ -4675,9 +4535,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-disp_1637",
-            "DisplayLedAddress": "r-disp_1637",
-            "DisplayLedConnector": 1,
+            "Name": "r-disp_1637:1",
+            "DisplayLedAddress": "r-disp_1637:1",
             "DisplayLedModuleSize": 4,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
@@ -4694,8 +4553,6 @@
             "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-disp_1637",
           "GUID": "12446bcf-6104-45ee-8efd-c1889a35b94d",
           "Active": true,
           "Name": "RADIO - SQWAK - Display - decimal 1",
@@ -4729,9 +4586,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-disp_1637",
-            "DisplayLedAddress": "r-disp_1637",
-            "DisplayLedConnector": 1,
+            "Name": "r-disp_1637:1",
+            "DisplayLedAddress": "r-disp_1637:1",
             "DisplayLedModuleSize": 4,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
@@ -4748,8 +4604,6 @@
             "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-disp_1637",
           "GUID": "feccfd97-9f8a-4725-9e38-2365b067b58e",
           "Active": true,
           "Name": "RADIO - SQWAK - Display - decimal 2",
@@ -4783,9 +4637,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-disp_1637",
-            "DisplayLedAddress": "r-disp_1637",
-            "DisplayLedConnector": 1,
+            "Name": "r-disp_1637:1",
+            "DisplayLedAddress": "r-disp_1637:1",
             "DisplayLedModuleSize": 4,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
@@ -4802,8 +4655,6 @@
             "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-disp_1637",
           "GUID": "5f046602-a4c3-4e5e-a7c6-24becbba9ed8",
           "Active": true,
           "Name": "RADIO - SQWAK - Display - decimal 3",
@@ -4837,9 +4688,8 @@
             "Float64": 8888.0
           },
           "Device": {
-            "Name": "r-disp_1637",
-            "DisplayLedAddress": "r-disp_1637",
-            "DisplayLedConnector": 1,
+            "Name": "r-disp_1637:1",
+            "DisplayLedAddress": "r-disp_1637:1",
             "DisplayLedModuleSize": 4,
             "DisplayLedPadding": true,
             "DisplayLedPaddingChar": "0",
@@ -4856,8 +4706,6 @@
             "DisplayLedBrightnessReference": "caa98689-6654-4b34-9308-d4cfbb29b867",
             "Type": "LedModule"
           },
-          "DeviceType": "Display Module",
-          "DeviceName": "r-disp_1637",
           "GUID": "6b928ffc-c71e-4d7c-b8f2-5ad3d5eae944",
           "Active": true,
           "Name": "RADIO - SQWAK - Display - decimal 4",
@@ -4897,8 +4745,6 @@
             "PwmMode": true,
             "Type": "Output"
           },
-          "DeviceType": "Output",
-          "DeviceName": "r-pin_pwm",
           "GUID": "9eeefda2-7a78-444d-b7de-7b95db4a18f8",
           "Active": true,
           "Name": "RADIO - Bright Leds - Pwm",
@@ -5029,7 +4875,6 @@
             "type": 1,
             "Float64": 1.0
           },
-          "DeviceType": "-",
           "GUID": "4ac54e20-6808-4da4-ad60-0a548be2807b",
           "Active": true,
           "Name": "RADIO - VARS - r_var_bright_displays",
@@ -5072,7 +4917,6 @@
             "type": 1,
             "Float64": 1.0
           },
-          "DeviceType": "-",
           "GUID": "caa98689-6654-4b34-9308-d4cfbb29b867",
           "Active": true,
           "Name": "RADIO - VARS - r_var_bright_sqwak",
@@ -5107,7 +4951,6 @@
             "type": 1,
             "Float64": 1.0
           },
-          "DeviceType": "-",
           "GUID": "8fdb7a9d-fb60-421a-bb24-25b4b2bd6514",
           "Active": true,
           "Name": "RADIO - VARS - r_var_transponder_mode",
@@ -5130,7 +4973,6 @@
             "type": 1,
             "Float64": 1.0
           },
-          "DeviceType": "-",
           "GUID": "bee44f5e-1a62-4f21-878b-eca634ee8fdb",
           "Active": true,
           "Name": "RADIO - VARS - r_var_caret_pos_adf",
@@ -5149,5 +4991,5 @@
     "FSUIPC": false,
     "ProSim": false
   },
-  "_version": "0.10"
+  "_version": "0.11"
 }
