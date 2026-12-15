@@ -2427,8 +2427,8 @@
         {
           "button": {
             "onRelease": {
-              "Command": "(A:LIGHT TAXI, Bool) ! 1 r (>K:2:TAXI_LIGHTS_SET)\n",
-              "PresetId": "76696abc-dcce-4148-be15-663bb3493f21",
+              "Command": "(L:MY_TAXI_STATE, Number) 0 == if{ \n    1 (>L:MY_TAXI_STATE) \n    1 (>K:TAXI_LIGHTS_SET) \n} els{ \n    0 (>L:MY_TAXI_STATE) \n    0 (>K:TAXI_LIGHTS_SET) \n}\n",
+              "PresetId": "",
               "Type": "MSFS2020CustomInputAction"
             },
             "LongReleaseDelay": 350,
@@ -2439,7 +2439,7 @@
             "Type": "Button",
             "Name": "a-light_taxi_push"
           },
-          "GUID": "024f2437-ae79-4fe2-b3af-4f57078eb504",
+          "GUID": "8b8d6267-5ed9-4467-a78d-90205c444d92",
           "Active": true,
           "Name": "AP - Lights Taxi - Push",
           "Type": "InputConfigItem",
